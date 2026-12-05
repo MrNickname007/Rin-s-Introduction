@@ -1,2 +1,2 @@
-👋 Hi, I’m Nick
-🇮🇩 Indonesia
+👋 哈喽，我是 Nick
+🎓 北京航空航天大学 2025-2029
